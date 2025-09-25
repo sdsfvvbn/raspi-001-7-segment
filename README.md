@@ -25,7 +25,7 @@
 ***
 
 ### 圖示
-![image](https://hackmd.io/_uploads/ByDkxFM3ll.png)
+<img width="781" height="305" alt="image" src="https://github.com/user-attachments/assets/9e126cae-1549-4383-934c-05baed507832" />
 
 
 ### 系統功能
